@@ -57,6 +57,7 @@ module Boxcars
 
         response = conn.post('/chat/completions') do |req|
           req.headers['Authorization'] = "Bearer #{api_key}"
+          req.headers['X-Pplx-Integration'] = 'boxcars'
           req.body = api_request_params
         end
 
