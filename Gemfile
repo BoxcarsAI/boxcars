@@ -24,7 +24,7 @@ group :development, :test do
   gem "nokogiri", "~> 1.18"
   gem "sequel", "~> 5.108"
   gem "ruby-anthropic", "~> 0.4"
-  gem "debug", "~> 1.9"
+  gem "debug", "~> 1.11"
   gem "rspec", "~> 3.13"
   gem "rubocop", "~> 1.91"
   gem "vcr", "~> 6.4.0"
